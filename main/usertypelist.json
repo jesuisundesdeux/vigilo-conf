@@ -29,45 +29,11 @@
    {
       "utid": 2,
       "utname": "Cycliste",
-      "utname_en_US": "Cyclist",
-      "utsubtypes": [
-         {
-            "stid": 201,
-            "stname": "Vélo cargo",
-            "stname_en_US": "Cargo bike"
-         },
-         {
-            "stid": 202,
-            "stname": "Avec une remorque",
-            "stname_en_US": "With a trailer"
-         },
-         {
-            "stid": 203,
-            "stname": "Avec un enfant",
-            "stname_en_US": "With a child"
-         }
-      ]
-   },
-   {
-      "utid": 3,
-      "utname": "PMR",
-      "utname_en_US": "PRM"
+      "utname_en_US": "Cyclist"
    },
    {
       "utid": 4,
       "utname": "VÉLI",
-      "utname_en_US": "LEV",
-      "utsubtypes": [
-         {
-            "stid": 401,
-            "stname": "Trottinette",
-            "stname_en_US": "Scooter"
-         },
-         {
-            "stid": 402,
-            "stname": "Gyroroue ou hoverboard",
-            "stname_en_US": "Unicycle or hoverboard"
-         }
-      ]
+      "utname_en_US": "LEV"
    }
 ]
