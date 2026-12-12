@@ -56,14 +56,29 @@
 				"pattern": "^.*$"
 			},
             "catdisable": {
-				"$id": "#root/items/catname_en_US", 
-				"title": "catdisable", 
+				"$id": "#root/items/catname_en_US",
+				"title": "catdisable",
 				"type": "boolean",
 				"default": "",
 				"examples": [
 					true
 				],
 				"pattern": "^.*$"
+			},
+			"catusertypes": {
+				"$id": "#root/items/catusertypes",
+				"title": "Catusertypes",
+				"type": "array",
+				"default": [],
+				"examples": [
+					[1, 2]
+				],
+				"items": {
+					"$id": "#root/items/catusertypes/items",
+					"title": "Utid",
+					"type": "integer",
+					"default": 0
+				}
 			}
 		}
 	}
