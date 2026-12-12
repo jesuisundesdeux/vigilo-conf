@@ -1,0 +1,114 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/usertypelist.json",
+	"title": "Root",
+	"type": "array",
+	"default": [],
+	"items": {
+		"$id": "#root/items",
+		"title": "Items",
+		"type": "object",
+		"required": [
+			"utid",
+			"utname",
+			"utname_en_US"
+		],
+		"properties": {
+			"utid": {
+				"$id": "#root/items/utid",
+				"title": "Utid",
+				"type": "integer",
+				"examples": [
+					1
+				],
+				"default": 0
+			},
+			"utname": {
+				"$id": "#root/items/utname",
+				"title": "Utname",
+				"type": "string",
+				"default": "",
+				"examples": [
+					"Piéton"
+				],
+				"pattern": "^.*$"
+			},
+			"utname_en_US": {
+				"$id": "#root/items/utname_en_US",
+				"title": "Utname_en_us",
+				"type": "string",
+				"default": "",
+				"examples": [
+					"Pedestrian"
+				],
+				"pattern": "^.*$"
+			},
+			"utdisable": {
+				"$id": "#root/items/utdisable",
+				"title": "Utdisable",
+				"type": "boolean",
+				"default": false,
+				"examples": [
+					true
+				]
+			},
+			"utsubtypes": {
+				"$id": "#root/items/utsubtypes",
+				"title": "Utsubtypes",
+				"type": "array",
+				"default": [],
+				"items": {
+					"$id": "#root/items/utsubtypes/items",
+					"title": "Subtype",
+					"type": "object",
+					"required": [
+						"stid",
+						"stname",
+						"stname_en_US"
+					],
+					"properties": {
+						"stid": {
+							"$id": "#root/items/utsubtypes/items/stid",
+							"title": "Stid",
+							"type": "integer",
+							"examples": [
+								101
+							],
+							"default": 0
+						},
+						"stname": {
+							"$id": "#root/items/utsubtypes/items/stname",
+							"title": "Stname",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"En fauteuil roulant"
+							],
+							"pattern": "^.*$"
+						},
+						"stname_en_US": {
+							"$id": "#root/items/utsubtypes/items/stname_en_US",
+							"title": "Stname_en_us",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"Wheelchair user"
+							],
+							"pattern": "^.*$"
+						},
+						"stdisable": {
+							"$id": "#root/items/utsubtypes/items/stdisable",
+							"title": "Stdisable",
+							"type": "boolean",
+							"default": false,
+							"examples": [
+								true
+							]
+						}
+					}
+				}
+			}
+		}
+	}
+}
