@@ -25,7 +25,8 @@
       "catid":5,
       "catname":"Absence d'arceaux de stationnement",
       "catname_en_US":"Missing bicycle parking",
-      "catresolvable": true
+      "catresolvable": true,
+      "catusertypes": [2, 4]
    },
    {
       "catcolor":"crimson",
@@ -67,7 +68,8 @@
       "catid":10,
       "catname":"Vol ou dégradation de vélo",
       "catname_en_US":"Bike theft or vandalism",
-      "catresolvable": false
+      "catresolvable": false,
+      "catusertypes": [2, 4]
    },
    {
       "catcolor":"grey",
